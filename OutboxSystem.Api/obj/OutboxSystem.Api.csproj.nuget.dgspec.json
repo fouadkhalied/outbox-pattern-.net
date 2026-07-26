@@ -1,0 +1,345 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Api\\OutboxSystem.Api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Api\\OutboxSystem.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Api\\OutboxSystem.Api.csproj",
+        "projectName": "OutboxSystem.Api",
+        "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Api\\OutboxSystem.Api.csproj",
+        "packagesPath": "C:\\Users\\foukh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\foukh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj"
+              },
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Infrastructure\\OutboxSystem.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Infrastructure\\OutboxSystem.Infrastructure.csproj"
+              },
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Service\\OutboxSystem.Service.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Service\\OutboxSystem.Service.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[14.2.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[10.2.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files (x86)\\dotnet\\sdk\\8.0.423/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj",
+        "projectName": "OutboxSystem.Core",
+        "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj",
+        "packagesPath": "C:\\Users\\foukh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\foukh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files (x86)\\dotnet\\sdk\\8.0.423/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj",
+        "projectName": "OutboxSystem.Domain",
+        "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj",
+        "packagesPath": "C:\\Users\\foukh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\foukh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files (x86)\\dotnet\\sdk\\8.0.423/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Infrastructure\\OutboxSystem.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Infrastructure\\OutboxSystem.Infrastructure.csproj",
+        "projectName": "OutboxSystem.Infrastructure",
+        "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Infrastructure\\OutboxSystem.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\foukh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\foukh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj"
+              },
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files (x86)\\dotnet\\sdk\\8.0.423/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Service\\OutboxSystem.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Service\\OutboxSystem.Service.csproj",
+        "projectName": "OutboxSystem.Service",
+        "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Service\\OutboxSystem.Service.csproj",
+        "packagesPath": "C:\\Users\\foukh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\foukh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Core\\OutboxSystem.Core.csproj"
+              },
+              "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj": {
+                "projectPath": "C:\\Users\\foukh\\OneDrive\\Desktop\\OutboxSystem\\OutboxSystem.Domain\\OutboxSystem.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[14.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files (x86)\\dotnet\\sdk\\8.0.423/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

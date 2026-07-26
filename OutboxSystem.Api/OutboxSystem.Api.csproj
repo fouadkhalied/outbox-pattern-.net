@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.2.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OutboxSystem.Service\OutboxSystem.Service.csproj" />
+    <ProjectReference Include="..\OutboxSystem.Infrastructure\OutboxSystem.Infrastructure.csproj" />
+    <ProjectReference Include="..\OutboxSystem.Core\OutboxSystem.Core.csproj" />
+  </ItemGroup>
+
+</Project>

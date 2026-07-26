@@ -1,0 +1,17 @@
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\bin\Debug\net8.0\OutboxSystem.Service.deps.json
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\bin\Debug\net8.0\OutboxSystem.Service.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\bin\Debug\net8.0\OutboxSystem.Service.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\bin\Debug\net8.0\OutboxSystem.Core.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\bin\Debug\net8.0\OutboxSystem.Domain.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\bin\Debug\net8.0\OutboxSystem.Core.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\bin\Debug\net8.0\OutboxSystem.Domain.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSystem.Service.csproj.AssemblyReference.cache
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSystem.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSystem.Service.AssemblyInfoInputs.cache
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSystem.Service.AssemblyInfo.cs
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSystem.Service.csproj.CoreCompileInputs.cache
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSy.EB6DBB63.Up2Date
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSystem.Service.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\refint\OutboxSystem.Service.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\OutboxSystem.Service.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Service\obj\Debug\net8.0\ref\OutboxSystem.Service.dll

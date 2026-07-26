@@ -1,0 +1,17 @@
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\bin\Debug\net8.0\OutboxSystem.Infrastructure.deps.json
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\bin\Debug\net8.0\OutboxSystem.Infrastructure.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\bin\Debug\net8.0\OutboxSystem.Infrastructure.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\bin\Debug\net8.0\OutboxSystem.Core.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\bin\Debug\net8.0\OutboxSystem.Domain.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\bin\Debug\net8.0\OutboxSystem.Core.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\bin\Debug\net8.0\OutboxSystem.Domain.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSystem.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSystem.Infrastructure.AssemblyInfo.cs
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSy.C6318974.Up2Date
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSystem.Infrastructure.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\refint\OutboxSystem.Infrastructure.dll
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\OutboxSystem.Infrastructure.pdb
+C:\Users\foukh\OneDrive\Desktop\OutboxSystem\OutboxSystem.Infrastructure\obj\Debug\net8.0\ref\OutboxSystem.Infrastructure.dll
